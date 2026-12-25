@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+soc_events.db
+soc_events.db-wal
+soc_events.db-shm
+nginx/blocklist.conf
+incident_report_*.md

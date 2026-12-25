@@ -1,0 +1,26 @@
+services:
+  victim-web:
+    image: bkimminich/juice-shop
+    container_name: victim-web
+    restart: unless-stopped
+    networks:
+      - soc-net
+
+  waf-gateway:
+    image: nginx:alpine
+    container_name: waf-gateway
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx:/etc/nginx/custom:ro
+      - ./logs:/var/log/nginx
+    depends_on:
+      - victim-web
+    restart: unless-stopped
+    networks:
+      - soc-net
+
+networks:
+  soc-net:
+    driver: bridge
