@@ -2,6 +2,8 @@
 
 A self-hosted, end-to-end **Security Operations Center (SOC)** and **Active SOAR** platform engineered for Apple Silicon (M4, 16 GB Unified Memory). It combines containerized target instrumentation, hybrid **Signature + Machine Learning (Isolation Forest)** intrusion detection, dynamic **Nginx WAF IP containment**, and **100% offline LLM incident triage** accelerated on the M4 Metal GPU via **Apple MLX**.
 
+## Dashboard Preview
+![SOC Dashboard](dashboard.png)
 ## Architecture
 
 ~~~text
